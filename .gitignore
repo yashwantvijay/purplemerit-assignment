@@ -1,0 +1,11 @@
+node_modules
+dist
+.env*
+screens
+design-reference/
+tests/visual/baseline/
+tests/visual/output/
+tests/visual/diff/
+*.fig
+*.fig.tmp
+.fig-dev/

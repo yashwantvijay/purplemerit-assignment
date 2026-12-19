@@ -1,0 +1,44 @@
+.landing-page { min-height:1396px; background:#fff; color:#333; font-family:var(--font-profile); }
+.landing-nav { position:relative; height:65px; background:#f5f5f5; }
+.landing-logo { position:absolute; left:24px; top:20.5px; width:110px; height:24px; border-radius:2px; background:#bfbfbf; }
+.landing-links { position:absolute; left:416.667px; top:24px; display:flex; justify-content:space-between; width:250px; height:17px; white-space:nowrap; }
+.landing-links a { color:#737373; font:400 14px/17px var(--font-profile); text-decoration:none; }
+.landing-account { position:absolute; left:949.333px; top:16px; width:466.667px; height:33px; display:flex; align-items:center; justify-content:space-between; }
+.landing-sign-in { padding:0; min-height:0; height:17px; border:0; background:transparent; color:#010100; font:400 14px/17px var(--font-profile); }
+.landing-join { width:145px; height:33px; min-height:0; padding:0 16px; border:0; border-radius:4px; background:#1e1e1e; color:#fff; font:400 14px/17px var(--font-profile); }
+.landing-hero { position:relative; height:1331px; background:#fafafa; text-align:center; }
+.landing-eyebrow { position:absolute; left:615px; top:96px; width:210px; height:15px; color:#8c8c8c; font:400 12px/15px var(--font-profile); }
+.landing-hero h1 { position:absolute; left:340px; top:131px; width:760px; height:116px; color:#333; font:700 48px/58px var(--font-profile); letter-spacing:0; }
+.landing-description { position:absolute; left:440px; top:267px; width:560px; height:44px; color:#737373; font:400 18px/22px var(--font-profile); }
+.landing-actions { position:absolute; left:588px; top:331px; display:flex; align-items:start; gap:12px; width:264px; height:43px; }
+.landing-primary,.landing-secondary { width:126px; min-width:126px; height:41px; min-height:0; padding:12px 0; border-radius:4px; font:400 14px/17px var(--font-profile); text-decoration:none; }
+.landing-primary { background:#4d4d4d; color:#fff; border:0; }
+.landing-secondary { height:43px; border:1px solid #4d4d4d; background:#fff; color:#4d4d4d; }
+.landing-media { position:absolute; left:220px; top:394px; width:1000px; height:460px; display:grid; place-items:center; background:#d9d9d9; color:#8c8c8c; font:400 14px/17px var(--font-profile); }
+.landing-page :is(a,button):focus-visible { outline:2px solid #353241; outline-offset:3px; }
+@media (min-width:1441px) { .landing-links { left:50%; transform:translateX(-50%); }.landing-account { left:auto; right:24px; }.landing-eyebrow,.landing-hero h1,.landing-description,.landing-actions,.landing-media { left:50%; transform:translateX(-50%); } }
+@media (max-width:1439px) and (min-width:801px) {
+  .landing-nav,.landing-hero { width:100%; }
+  .landing-links { left:29%; }
+  .landing-account { left:auto; right:24px; width:33%; }
+  .landing-eyebrow { left:50%; transform:translateX(-50%); }
+  .landing-hero h1 { left:50%; transform:translateX(-50%); max-width:calc(100% - 48px); }
+  .landing-description { left:50%; transform:translateX(-50%); }
+  .landing-actions { left:50%; transform:translateX(-50%); }
+  .landing-media { left:50%; transform:translateX(-50%); width:min(1000px,calc(100% - 48px)); }
+}
+@media (max-width:800px) {
+  .landing-page { min-height:100vh; }
+  .landing-nav { height:auto; min-height:65px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:16px 20px; }
+  .landing-logo,.landing-links,.landing-account { position:static; }
+  .landing-logo { display:block; flex:none; }
+  .landing-links { order:3; width:100%; justify-content:center; gap:clamp(14px,5vw,32px); }
+  .landing-account { width:auto; gap:18px; }
+  .landing-hero { height:auto; min-height:760px; padding:72px 20px 80px; display:flex; flex-direction:column; align-items:center; gap:24px; }
+  .landing-eyebrow,.landing-hero h1,.landing-description,.landing-actions,.landing-media { position:static; transform:none; width:auto; height:auto; max-width:100%; }
+  .landing-hero h1 { font-size:clamp(32px,8vw,48px); line-height:1.17; }
+  .landing-description { font-size:16px; line-height:1.35; }
+  .landing-actions { display:flex; flex:none; }
+  .landing-media { width:100%; height:auto; aspect-ratio:1000/460; min-height:200px; }
+}
+@media (max-width:460px) { .landing-join { width:auto; padding-inline:10px; font-size:12px; } .landing-sign-in { font-size:12px; } }

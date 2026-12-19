@@ -1,0 +1,362 @@
+[
+  {
+    "id": "1:2413",
+    "name": "3a — Sign In or Sign Up (Creator) — ACC-001",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:2436",
+    "name": "3b — Continue with Email (Existing Account) — ACC-001",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:2453",
+    "name": "3c — Continue with Email (New Account) — ACC-001",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:2469",
+    "name": "3f — Profile Completion (Creator) — PRO-001",
+    "width": 1440,
+    "height": 960,
+    "status": "Partial",
+    "scenario": null
+  },
+  {
+    "id": "1:2490",
+    "name": "Landing Page — Lo-Fi (Dummy)",
+    "width": 1440,
+    "height": 1396,
+    "status": "Missing",
+    "scenario": null
+  },
+  {
+    "id": "1:2514",
+    "name": "3e — OTP Verification — ACC-004",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:2533",
+    "name": "3a — Sign In or Sign Up via Phone (Creator) — ACC-001a",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:2566",
+    "name": "3f — Profile Completion (Creator) — Upload Error (Invalid File)",
+    "width": 1440,
+    "height": 960,
+    "status": "Broken",
+    "scenario": null
+  },
+  {
+    "id": "1:2590",
+    "name": "3f — Profile Completion (Creator) — Upload Error (Invalid File)",
+    "width": 1440,
+    "height": 960,
+    "status": "Partial",
+    "scenario": null
+  },
+  {
+    "id": "1:2614",
+    "name": "3f — Profile Completion (Creator) — Crop Photo (Upload Failed)",
+    "width": 1440,
+    "height": 960,
+    "status": "Missing",
+    "scenario": null
+  },
+  {
+    "id": "1:2656",
+    "name": "3a — Sign In or Sign Up (Creator) — Filled (Active)",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:2679",
+    "name": "3a — Sign In or Sign Up via Phone (Creator) — Filled (Active)",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:2695",
+    "name": "3b — Continue with Email (Existing Account) — Filled (Active)",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:2712",
+    "name": "3c — Continue with Email (New Account) — Filled (Active)",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:2728",
+    "name": "3f — Profile Completion (Creator) — Filled (Active)",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:2749",
+    "name": "3e — OTP Verification — Filled (Active)",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:2774",
+    "name": "3f — Profile Completion (Creator) — PRO-002",
+    "width": 1440,
+    "height": 960,
+    "status": "Partial",
+    "scenario": null
+  },
+  {
+    "id": "1:2795",
+    "name": "3g — Your Website (Preview + Customize) — New",
+    "width": 1440,
+    "height": 1168,
+    "status": "Partial",
+    "scenario": null
+  },
+  {
+    "id": "1:3392",
+    "name": "3f — Profile Completion (Creator) — Crop Photo (After Upload)",
+    "width": 1440,
+    "height": 960,
+    "status": "Partial",
+    "scenario": null
+  },
+  {
+    "id": "1:3447",
+    "name": "3b-recovery-1 — Reset Password (Request) — ACC-006",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:3459",
+    "name": "3b-recovery-2 — Check Your Inbox — ACC-006",
+    "width": 1440,
+    "height": 960,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:3472",
+    "name": "3c — Continue with Email (New Account) — Error (Weak Password)",
+    "width": 1440,
+    "height": 960,
+    "status": "Partial",
+    "scenario": null
+  },
+  {
+    "id": "1:3492",
+    "name": "3b — Continue with Email (Existing Account) — Error (Incorrect Password)",
+    "width": 1440,
+    "height": 960,
+    "status": "Partial",
+    "scenario": null
+  },
+  {
+    "id": "1:3512",
+    "name": "3e — OTP Verification — Error (Incorrect Code)",
+    "width": 1440,
+    "height": 960,
+    "status": "Partial",
+    "scenario": null
+  },
+  {
+    "id": "1:3540",
+    "name": "3f — Profile Completion (Creator) — Error (Username Taken)",
+    "width": 1440,
+    "height": 960,
+    "status": "Partial",
+    "scenario": null
+  },
+  {
+    "id": "1:3572",
+    "name": "3a — Sign In or Sign Up (Creator) — Error (Invalid Email)",
+    "width": 1440,
+    "height": 960,
+    "status": "Partial",
+    "scenario": null
+  },
+  {
+    "id": "1:3628",
+    "name": "C1 — Calls: Landing (Fans)",
+    "width": 1440,
+    "height": 1024,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:3907",
+    "name": "C23 — Calls: View details · Fan request (Side panel)",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:4229",
+    "name": "C32 — Calls: After Decline (Priya refunded)",
+    "width": 1440,
+    "height": 1202,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:4503",
+    "name": "C36 — Calls: Decline · Fan (Modal)",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:4803",
+    "name": "C49 — Calls: Upcoming call · More menu (⋯)",
+    "width": 1440,
+    "height": 1202,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:5051",
+    "name": "C48 — Calls: Join window open (10 min before)",
+    "width": 1440,
+    "height": 1202,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:5333",
+    "name": "C50 — Calls: Call has started (Join now)",
+    "width": 1440,
+    "height": 1202,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:5615",
+    "name": "C51 — Any page: Upcoming call notification (10 min before)",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:5730",
+    "name": "C51b — Any page: Call started notification",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:5849",
+    "name": "C26 — Availability: Copy hours (Popover)",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:6096",
+    "name": "C25 — Availability: + Add hours (inline edit)",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:6338",
+    "name": "C0 (alt) — Bookings: First-time intro (Hero + Get started)",
+    "width": 1440,
+    "height": 1024,
+    "status": "Present",
+    "scenario": null
+  },
+  {
+    "id": "1:6470",
+    "name": "C5 — Calls: Availability & pricing · Availability tab",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:6700",
+    "name": "C26b — Availability: Copy again (days already match)",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:6958",
+    "name": "C40 — Availability: Save · Saving…",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:7171",
+    "name": "C40b — Availability: Save · Changes saved (Toast)",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:7380",
+    "name": "C41 — Availability: Unsaved changes (Modal)",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:7616",
+    "name": "C42 — Availability: Switching tab with unsaved changes (Modal)",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  },
+  {
+    "id": "1:7926",
+    "name": "C27 — Availability: Add unavailable days (Modal)",
+    "width": 1440,
+    "height": 1024,
+    "status": "Implemented",
+    "scenario": null
+  }
+]
