@@ -1,31 +1,148 @@
-# Creators.app — login and bookings
+# Creators.app | Creator Onboarding and Booking Management
 
-Frontend exercise in React, TypeScript, Vite and Geist. Use Node 22.12+ or 24.
-Run npm ci then npm run dev. Open the printed localhost URL.
-For production run npm run build then npm run preview. The compiled site lives in dist.
-For Vercel import the GitHub repository containing package.json at its root, select Vite and publish dist. No environment variables needed.
+A responsive frontend application built as part of the PurpleMerit Full Stack Developer assignment, implementing the provided Figma designs for creator onboarding, authentication and booking management.
 
-## Demo walkthrough
+## Features
 
-Use only test details. Sign in with demo@example.com and Creator@123.
-Any valid address starting with new or signup opens registration instead. Try new@example.com and an eight-character password including a letter, number and symbol. Try aanya for a taken username. Phone mode accepts 9876543210 with code 123456. Google and Apple simulate profile entry. No real credentials, external authentication, password reset messages or SMS are used.
+### Authentication and Onboarding
 
-On first entry, choose Set up bookings. Edit a day or copy Monday to weekdays, then save. Click Bookings to return. The sidebar Bookings shortcut also opens the populated example directly. Inspect a request, accept or decline it. The account button signs out. To reset demo data clear site storage or use a fresh private window.
+- Email and mobile authentication flows
+- Account registration and password validation
+- OTP verification and password recovery
+- Profile creation and username validation
+- Profile picture upload, cropping and error handling
+- Website preview with theme and typography customization
+
+### Booking Management
+
+- Booking dashboard and summary metrics
+- Incoming booking requests
+- Request details, acceptance and decline workflows
+- Upcoming call management
+- Call countdowns and in-app notifications
+- Booking cancellation and simulated refund feedback
+
+### Availability Management
+
+- Weekly availability scheduling
+- Multiple time slots per day
+- Time-slot validation and conflict handling
+- Copy availability across selected days
+- Unavailable date range selection
+- Booking preferences and scheduling rules
+- Unsaved changes protection
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Component-based UI development |
+| TypeScript | Type safety |
+| Vite | Development and production builds |
+| CSS | Responsive layouts and design tokens |
+| Lucide React | Icons |
+| Playwright | Automated browser testing |
+
+## Demo Credentials
+
+The application uses simulated authentication for demonstration purposes.
+
+| Scenario | Credentials |
+|---|---|
+| Existing account | demo@example.com |
+| Password | Creator@123 |
+| New registration | new@example.com |
+| Mobile number | 9876543210 |
+| OTP | 123456 |
+
+### Exploring the Application
+
+1. Open the application and select Sign In.
+2. Enter the existing account credentials.
+3. Select Bookings from the sidebar to explore booking requests.
+4. Open a request to accept or decline it.
+5. Select Manage Availability to configure weekly schedules.
+6. Sign out and use the registration email to explore creator onboarding and website customization.
+
+For registration, use a password containing at least eight characters, including a letter, number and special character.
+
+A JPG or PNG profile image up to 5 MB is required.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 22.12+ or 24
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/yashwantvijay/purplemerit-assignment.git
+cd purplemerit-assignment
+npm ci
+npm run dev
+```
+
+Open http://localhost:5173 in your browser.
+
+### Production Build
+
+```bash
+npm run build
+npm run preview
+```
 
 ## Testing
 
-With the app running on port 5173, run npx playwright install chromium and npm test in a second terminal. URL and CHROME can override the server and browser executable. Screenshots go to screens/. Use an isolated demo origin. The script clears session storage in its own test context.
+Install the Playwright browser dependencies.
 
-For the 45 frame capture manifest, run `npm run test:visual` with the dev server running, then `npm run test:visual:compare`. The runner writes screenshots named by Figma node ID and a bounds report to `tests/visual/output/`. `URL`, `CHROME` and `NODES` (comma-separated IDs such as `1:2413,1:3628`) can select a server, browser or subset. Captures use isolated browser contexts and a fixed demo clock. Run `npm run test:booking:interactions` for booking workflows and `npm run test:availability` for hours, copying, saving, unsaved changes and unavailable days. `ASSET_INVENTORY.md` lists embedded Figma images, and the phase reports record implementation and limits. The visual report requires authentic Figma exports for any raster accuracy claim.
+```bash
+npx playwright install chromium
+```
 
-## Scope
+With the development server running, execute the following in a separate terminal.
 
-Browser-only simulation. Calls, availability, request decisions and notification preferences use localStorage scoped to each demo identity on this device. Notifications appear inside the app; no real bookings, payments, external notifications, messages, video, or refunds are issued. Timezone selection changes the displayed preference and does not convert sample call times. Demo calls use a schedule relative to the first session so call states remain reachable. Saving hours returns to the list when you select Bookings. The Pricing tab offers only a summary because the supplied references have no dedicated pricing editor; AI and unrelated sidebar pages also have no dedicated editor. The website preview, avatar cropping and mobile adaptation are approximations. The starting screen is the login overlay. Do not use as production authentication.
+```bash
+npm test
+npm run test:auth
+npm run test:website
+npm run test:booking
+npm run test:booking:interactions
+npm run test:availability
+npm run test:responsive
+```
 
-## VS Code on Windows
+### Visual Verification
 
-Extract the ZIP first. Open the folder containing package.json with File > Open Folder. In Terminal > New Terminal run npm.cmd ci. Press F5 and select Start Creators.app, or run npm.cmd run dev. A terminal launch opens the local site in your default browser. Stop the server with Ctrl+C.
+```bash
+npm run test:visual
+npm run test:visual:compare
+```
 
-The registration path requires a JPG or PNG up to 5 MB. For testing use public/kabir.png. To verify the sample availability warning select October 20 through 22, 2026. The conflict data uses fixed sample dates. Use DESIGN.md for a frame-by-frame manual review. It is a list of design references, not a record of passing tests.
+The visual testing workflow covers 45 reference screens and interaction states, comparing browser element measurements against the supplied design specifications.
 
-The five example portraits were extracted from the supplied design. Only use them for this exercise. Keep the source Figma file out of the published repository.
+## Implementation Approach
+
+- Reusable React components with TypeScript interfaces
+- Shared design tokens for consistent styling
+- Responsive desktop, tablet and mobile layouts
+- Form validation and accessible keyboard interactions
+- Identity-specific browser storage for demo data
+- Automated functional and visual regression testing
+
+## Project Scope
+
+This assignment focuses on frontend implementation and design fidelity.
+
+Authentication, booking transactions, refunds, notifications and video calls are simulated locally. No external backend or payment services are required.
+
+Availability preferences and booking decisions persist in browser storage. The pricing section provides a sample summary, and timezone selection stores the preferred timezone without converting sample call times.
+
+AI-assisted development tools were used in accordance with the assignment instructions.
+
+## Author
+
+**Yashwant V**
+
+[GitHub](https://github.com/yashwantvijay)
